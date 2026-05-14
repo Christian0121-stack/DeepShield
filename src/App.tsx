@@ -802,6 +802,15 @@ export default function App() {
 
   const analyzeMediaWithGemini = async (base64Data: string): Promise<AnalysisData> => {
     const apiKey = import.meta.env.VITE_GEMINI_API_KEY || process.env.GEMINI_API_KEY || '';
+
+       // DEBUG LOGS - Remove this after testing
+    console.log("--- DEBUG GEMINI KEY ---");
+    console.log("VITE_GEMINI_API_KEY:", import.meta.env.VITE_GEMINI_API_KEY ? "Found (Starts with " + import.meta.env.VITE_GEMINI_API_KEY.substring(0, 5) + ")" : "Not Found");
+    console.log("process.env.GEMINI_API_KEY:", process.env.GEMINI_API_KEY ? "Found (Starts with " + process.env.GEMINI_API_KEY.substring(0, 5) + ")" : "Not Found");
+    console.log("Final Key used:", apiKey ? "YES (Starts with " + apiKey.substring(0, 5) + ")" : "NO KEY FOUND");
+    console.log("------------------------");
+
+    
     const ai = new GoogleGenAI({ apiKey });
 
     const promptText = `
