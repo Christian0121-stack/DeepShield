@@ -1,0 +1,14 @@
+{
+  "name": "DeepShield AI",
+  "description": "An advanced Multimodal AI Agent system powered by Gemini for real-time deepfake detection, forensic analysis, and neural evidence visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Multimodal Video Reasoning",
+    "Gemini-Powered Multi-Agent Orchestration",
+    "Real-time Forensic Evidence Visualization",
+    "Automated Threat Mitigation"
+  ]
+}
